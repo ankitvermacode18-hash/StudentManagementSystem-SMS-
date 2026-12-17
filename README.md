@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusFlow — Smart Student Management System
 
 A complete, production-quality **MERN stack** (MongoDB, Express, React, Node.js) web application for running campus academics end to end. Students get a personal academic workspace; teachers get a full faculty console to manage students, attendance, assignments, results, subjects and fees — all backed by a real REST API and MongoDB database.
@@ -334,3 +335,12 @@ Re-run `npm run seed` at any time to reset the database to this pristine state (
 - This is a single-institution demo: there is no separate admin role — teachers manage students, subjects, attendance, results and fees, while students have read/self-service access to their own data.
 - `.env` files, `node_modules/` and build output are git-ignored; only `.env.example` is tracked.
 - For production, set a strong `JWT_SECRET`, serve the frontend over HTTPS, set `CLIENT_URL` to the deployed origin, and use `NODE_ENV=production` with a managed MongoDB instance.
+=======
+# studentManagementSystem
+this is about to manage all activity of college students
+<br>
+author_ name - Ankit Verma
+<br>
+created_by- Ankit Verma
+
+>>>>>>> 8e0ee851dfdbd0c20ad4be5c6e08d9836169a485
